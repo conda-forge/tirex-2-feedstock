@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.0"
+  version: "0.5.0"
 
 package:
   name: tirex-2
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/t/tirex-2/tirex_2-${{ version }}.tar.gz
-  sha256: cba2b7f296ec6f6654c7f2ad5d719c6f4f5c376009dec8890e25495ba03faadb
+  sha256: 4eedfd82b28f9dbbac8f4de57513eb5cc3d1402a4dcabccfedf81679347e7a4e
 
 build:
   number: 0
